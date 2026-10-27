@@ -1,25 +1,46 @@
 # Pratap Nayak
 
-Machining engineer broadening into management and applied AI.
+**Manufacturing Engineering & Technology Leader**
+Cutting tool and machining solutions · Executive MBA (with AI), IIM Sirmaur
 
-Pursuing an Executive MBA (with AI) at IIM Sirmaur.
+> Machining expertise, engineered to scale.
 
-This is where I turn my learning into free, practical tools and frameworks for manufacturing and business decisions.
+I lead the engineering that solves machining problems for global manufacturers, and turn each solution into a system the whole team can reuse. Here I build free tools for manufacturing and management decisions.
 
-## Three pillars
+## Free tools
 
-**Engineering**: Engineering and machining calculators.
+### Manufacturing and operations
 
-**Management**: Frameworks and decision tools.
+| Tool | What it does |
+|---|---|
+| [Cost per Part](https://nayak-pratap.github.io/MBA-Business-Case-Cost-per-Part/) | Business-case calculator for machining cost per part, with NPV and break-even |
+| [Facility Location (MILP)](https://nayak-pratap.github.io/MBA-SCM-Facility-Location-MILP/) | Facility location decisions modelled as a mixed-integer linear program |
 
-**Technology**: AI for operations, particularly knowledge management.
+### Technology
 
-## How I build
+| Tool | What it does |
+|---|---|
+| [Engineering AI Value Case](https://nayak-pratap.github.io/MBA-Engineering-AI-Value-Case/) | Evidence-tagged value case for engineering AI use cases. Separates measured inputs from assumptions and shows which assumption could break the case |
 
-- Every tool shows its formulas, assumptions and a worked example.
-- Built from standard, published equations. No employer data.
-- For education and reference. Always verify against manufacturer recommendations before applying on the shop floor.
+### Leadership and decisions
+
+| Tool | What it does |
+|---|---|
+| [Manager's Field Guide](https://nayak-pratap.github.io/MBA-Managers-Field-Guide/) | Say what you are trying to do and get the management frameworks that fit, with templates and small working tools |
+| [Interview Panel Score Audit](https://nayak-pratap.github.io/MBA-Interview-Panel-Score-Audit/) | Shows how much interviewer leniency changes a hiring shortlist, and where the data cannot separate candidates |
+
+## Background
+
+- Leads a team of cutting tool and machining solutions engineers
+- Built an AI-enabled engineering knowledge system on Microsoft 365 and Copilot
+- Executive MBA (with AI), IIM Sirmaur
+- B.Tech, Engineering Technology, BITS Pilani (WILP)
+- Preparing for Lean Six Sigma Black Belt
 
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/pratap-nayak)
+
+---
+
+*Tools are for educational and reference use. All examples are synthetic. Verify against manufacturer recommendations and your own policies before applying on the shop floor. Views are my own.*
