@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pratap Nayak — Manufacturing Engineering &amp; Technology Leader</title>
+<meta name="description" content="Pratap Nayak leads cutting tool and machining solutions engineering for global manufacturers, and builds the knowledge and AI systems that make it scale.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --paper:#f6f4ef;
+    --paper-card:#fffefb;
+    --ink:#1a212e;
+    --ink-mute:#5c6674;
+    --line:#dcdfe3;
+    --line-strong:#b9c0ca;
+    --blue:#1d4e89;
+    --blue-dim:#7c9abd;
+    --blue-wash:#eaf0f7;
+    --copper:#9a6b2b;
+    --copper-dim:#c9a468;
+
+    --font-display:'Space Grotesk', sans-serif;
+    --font-body:'IBM Plex Sans', sans-serif;
+    --font-mono:'IBM Plex Mono', monospace;
+
+    --content-w:680px;
+    --sheet-w:940px;
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *{ animation-duration:0.01ms !important; transition-duration:0.01ms !important; }
+  }
+
+  body{
+    margin:0;
+    background:
+      repeating-linear-gradient(0deg, rgba(29,78,137,0.035) 0, rgba(29,78,137,0.035) 1px, transparent 1px, transparent 48px),
+      repeating-linear-gradient(90deg, rgba(29,78,137,0.035) 0, rgba(29,78,137,0.035) 1px, transparent 1px, transparent 48px),
+      var(--paper);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{ color:var(--blue); }
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--blue);
+    outline-offset:3px;
+  }
+
+  h1,h2,h3{ font-family:var(--font-display); font-weight:700; margin:0; letter-spacing:-0.01em; color:var(--ink); }
+  .mono{ font-family:var(--font-mono); }
+
+  /* NAV */
+  header.site-nav{
+    position:fixed; top:0; left:0; right:0; z-index:50;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 32px;
+    background:rgba(246,244,239,0.88);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .site-nav .mark{ font-family:var(--font-mono); font-size:13px; color:var(--ink-mute); letter-spacing:0.03em; }
+  .site-nav .mark strong{ color:var(--ink); font-weight:500; }
+  .site-nav nav{ display:flex; gap:20px; }
+  .site-nav nav a{
+    font-family:var(--font-mono); font-size:12px; color:var(--ink-mute);
+    text-decoration:none; letter-spacing:0.03em; position:relative; padding-bottom:3px;
+  }
+  .site-nav nav a::after{
+    content:''; position:absolute; left:0; right:0; bottom:0; height:1px;
+    background:var(--blue); transform:scaleX(0); transform-origin:left;
+    transition:transform 0.25s ease;
+  }
+  .site-nav nav a:hover::after, .site-nav nav a.active::after{ transform:scaleX(1); }
+  .site-nav nav a.active{ color:var(--ink); }
+  @media (max-width:1100px){ .site-nav .mark .mark-role{ display:none; } }
+  @media (max-width:840px){ .site-nav nav{ display:none; } }
+
+  /* SHEET */
+  .sheet{
+    position:relative;
+    max-width:var(--sheet-w);
+    margin:0 auto 56px;
+    padding:56px 60px 44px;
+    border:1px solid var(--line);
+    background:var(--paper-card);
+  }
+  .sheet::before, .sheet::after, .sheet .tick-br, .sheet .tick-bl{
+    content:''; position:absolute; width:14px; height:14px; border-color:var(--blue-dim);
+  }
+  .sheet::before{ top:-1px; left:-1px; border-top:2px solid; border-left:2px solid; }
+  .sheet::after{ top:-1px; right:-1px; border-top:2px solid; border-right:2px solid; }
+  .sheet .tick-bl{ bottom:-1px; left:-1px; border-bottom:2px solid; border-left:2px solid; }
+  .sheet .tick-br{ bottom:-1px; right:-1px; border-bottom:2px solid; border-right:2px solid; }
+
+  .title-block{
+    margin-top:38px; padding-top:14px; border-top:1px solid var(--line);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+    font-family:var(--font-mono); font-size:11px; color:var(--ink-mute); letter-spacing:0.03em;
+  }
+
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:var(--font-mono); font-size:12px; color:var(--blue);
+    letter-spacing:0.03em; margin-bottom:18px; text-transform:uppercase;
+  }
+  .eyebrow::before{ content:''; width:22px; height:1px; background:var(--blue); }
+
+  .sheet h2{ font-size:clamp(30px,4vw,42px); line-height:1.08; margin-bottom:14px; }
+  .subhead{ color:var(--ink-mute); font-size:18px; max-width:var(--content-w); margin-bottom:30px; }
+  .body-copy{ max-width:var(--content-w); }
+  .body-copy p{ margin:0 0 18px; }
+  .body-copy p:last-child{ margin-bottom:0; }
+  .body-copy ul{ padding-left:18px; margin:0 0 18px; max-width:var(--content-w); }
+  .body-copy li{ margin-bottom:6px; }
+
+  .pivot{
+    max-width:var(--content-w); border-left:2px solid var(--blue);
+    padding:4px 0 4px 20px; margin:26px 0; font-weight:500; color:var(--ink);
+  }
+
+  .pullquote{
+    font-family:var(--font-display); font-weight:700;
+    font-size:clamp(22px,3vw,30px); line-height:1.3;
+    max-width:640px; margin:28px 0 0; color:var(--ink);
+  }
+
+  .closing-line{
+    margin-top:32px; padding-top:20px; border-top:1px solid var(--line);
+    color:var(--ink-mute); font-style:italic; max-width:var(--content-w);
+  }
+
+  /* HERO */
+  .hero{
+    max-width:var(--sheet-w); margin:0 auto; padding:150px 60px 60px;
+    display:grid; grid-template-columns:200px 1fr; gap:56px; align-items:center;
+  }
+  .hero-photo-frame{
+    width:190px; height:190px; position:relative; justify-self:start; overflow:hidden;
+    clip-path:polygon(18% 0,100% 0,100% 82%,82% 100%,0 100%,0 18%);
+    background:linear-gradient(155deg,var(--blue-wash),var(--paper-card));
+    border:1px solid var(--blue-dim);
+  }
+  .hero-photo-frame img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .hero-eyebrow{ font-family:var(--font-mono); font-size:13px; color:var(--ink-mute); margin-bottom:14px; }
+  .hero-eyebrow strong{ color:var(--blue); font-weight:500; }
+  .hero h1{ font-size:clamp(42px,6.4vw,68px); line-height:1; margin-bottom:6px; }
+  .hero .role-tag{ font-family:var(--font-display); font-weight:600; font-size:clamp(20px,2.4vw,26px); color:var(--blue); margin-bottom:16px; }
+  .hero .position-line{ font-size:17px; color:var(--ink); max-width:600px; margin-bottom:14px; font-weight:500; }
+  .hero .support-line{ color:var(--ink-mute); max-width:600px; margin-bottom:8px; }
+  .hero .ctas{ display:flex; gap:16px; flex-wrap:wrap; margin-top:22px; }
+  .btn{
+    font-family:var(--font-mono); font-size:13px; letter-spacing:0.02em;
+    padding:13px 22px; text-decoration:none; display:inline-block; border:1px solid var(--blue);
+    color:var(--ink); background:transparent; transition:background 0.2s ease, color 0.2s ease;
+  }
+  .btn.primary{ background:var(--blue); color:#fff; font-weight:500; }
+  .btn.primary:hover{ background:#163f6e; }
+  .btn.secondary{ border-color:var(--line-strong); color:var(--ink-mute); }
+  .btn.secondary:hover{ border-color:var(--blue); color:var(--blue); }
+
+  @media (max-width:760px){
+    .hero{ grid-template-columns:1fr; padding:130px 24px 40px; text-align:left; }
+    .hero-photo-frame{ width:140px; height:140px; }
+    .sheet{ padding:40px 22px 32px; margin-bottom:40px; }
+  }
+
+  /* FACT ROW (hero) */
+  .impact-snapshot{ max-width:var(--sheet-w); margin:0 auto 52px; padding:0 60px; }
+  @media (max-width:760px){ .impact-snapshot{ padding:0 24px; } }
+
+  .stat-row{ display:flex; gap:32px; flex-wrap:wrap; margin-top:14px; }
+  .stat{ min-width:104px; }
+  .stat .num{ font-family:var(--font-display); font-size:32px; font-weight:700; color:var(--blue); line-height:1; }
+  .stat .lbl{ font-family:var(--font-mono); font-size:10.5px; color:var(--ink-mute); margin-top:6px; letter-spacing:0.02em; }
+
+  /* CAPABILITY STRIP */
+  .capability-strip{ max-width:var(--sheet-w); margin:0 auto 56px; padding:0 60px; }
+  .cap-head{
+    font-family:var(--font-display); font-weight:600;
+    font-size:clamp(20px,2.4vw,26px); line-height:1.35; color:var(--ink);
+    max-width:760px; margin-bottom:16px; border-left:2px solid var(--blue); padding-left:20px;
+  }
+  .cap-body{ color:var(--ink-mute); max-width:640px; margin-bottom:20px; }
+  .cap-tags{ display:flex; flex-wrap:wrap; gap:10px; }
+  .cap-tag{
+    font-family:var(--font-mono); font-size:12px; padding:8px 16px;
+    border:1px solid var(--line-strong); border-radius:999px; color:var(--ink);
+    background:var(--blue-wash); letter-spacing:0.02em;
+  }
+  @media (max-width:760px){ .capability-strip{ padding:0 24px; } }
+
+  /* STAGE FLOW */
+  .stage-flow{ display:flex; flex-direction:column; gap:0; margin:36px 0 30px; }
+  .stage{ display:grid; grid-template-columns:64px 1fr; gap:20px; padding:22px 0; border-top:1px solid var(--line); }
+  .stage:first-child{ border-top:none; }
+  .stage-num{ font-family:var(--font-mono); font-size:14px; color:var(--blue); padding-top:4px; }
+  .stage.current .stage-num{ color:var(--copper); }
+  .stage-title{ font-family:var(--font-display); font-size:21px; font-weight:700; margin-bottom:4px; }
+  .stage-time{ font-family:var(--font-mono); font-size:12px; color:var(--ink-mute); margin-bottom:8px; display:block; }
+  .stage.current .stage-time{ color:var(--copper); }
+  .stage p{ margin:0; max-width:560px; color:var(--ink); }
+  .stage .result-tags{ display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+  .stage .result-tag{ font-family:var(--font-mono); font-size:11.5px; padding:5px 10px; border:1px solid var(--line-strong); color:var(--ink-mute); background:var(--paper); }
+
+  .callout{
+    margin-top:8px; padding:22px 24px; border:1px solid var(--blue-dim);
+    background:var(--blue-wash); max-width:var(--content-w); font-size:15.5px; color:var(--ink);
+  }
+
+  /* EDUCATION */
+  .edu-grid{ display:grid; grid-template-columns:1.3fr 1fr; gap:48px; align-items:start; }
+  .timeline{ border-top:1px solid var(--line); }
+  .timeline-row{ display:grid; grid-template-columns:110px 1fr; gap:14px; padding:16px 0; border-bottom:1px solid var(--line); }
+  .timeline-row .yr{ font-family:var(--font-mono); font-size:13px; color:var(--blue); }
+  .timeline-row .ms{ font-size:14.5px; color:var(--ink); }
+  @media (max-width:820px){ .edu-grid{ grid-template-columns:1fr; } }
+
+  /* CAREER JOURNEY TAGS */
+  .journey-tags{ display:flex; flex-wrap:wrap; gap:8px; margin:26px 0 34px; }
+  .journey-tag{ font-family:var(--font-mono); font-size:12px; padding:7px 13px; border:1px solid var(--line-strong); color:var(--ink); background:var(--paper); }
+
+  /* EXPERIENCE */
+  .role{ padding:24px 0; border-top:1px solid var(--line); }
+  .role:first-child{ border-top:none; }
+  .role-head{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:6px; }
+  .role-title{ font-family:var(--font-display); font-size:22px; font-weight:700; }
+  .role-time{ font-family:var(--font-mono); font-size:12px; color:var(--ink-mute); align-self:flex-end; text-align:right; }
+  .role-sub{ color:var(--blue); font-size:14px; margin-bottom:10px; }
+  .role p{ max-width:var(--content-w); margin:0 0 12px; }
+  .role ul{ margin:0 0 12px; padding-left:18px; max-width:var(--content-w); }
+  .role li{ margin-bottom:6px; }
+
+  .role.compact{ padding:18px 0; }
+  .role.compact .role-title{ font-size:17px; }
+  .role.compact p, .role.compact ul{ opacity:0.9; font-size:14.5px; }
+  .role-toggle-wrap{ margin-top:6px; }
+  .role-toggle{
+    font-family:var(--font-mono); font-size:11.5px; color:var(--blue);
+    background:none; border:none; cursor:pointer; padding:6px 0; letter-spacing:0.02em;
+  }
+  .role-history{ display:none; }
+  .role-history.open{ display:block; }
+
+  /* CREDENTIALS */
+  .cred-grid{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:36px; }
+  @media (max-width:900px){ .cred-grid{ grid-template-columns:1fr 1fr; } }
+  .cred-col h3{ font-size:13px; font-family:var(--font-mono); color:var(--ink-mute); font-weight:500; margin-bottom:16px; letter-spacing:0.03em; text-transform:uppercase; }
+  .cred-item{ padding:14px 0; border-top:1px solid var(--line); }
+  .cred-item:first-of-type{ border-top:none; }
+  .cred-name{ font-weight:600; margin-bottom:3px; }
+  .cred-meta{ font-family:var(--font-mono); font-size:12px; color:var(--ink-mute); }
+  @media (max-width:700px){ .cred-grid{ grid-template-columns:1fr; } }
+
+  /* AWARDS */
+  .award-card{
+    display:grid; grid-template-columns:auto 1fr; gap:28px; align-items:center;
+    padding:26px 28px; border:1px solid var(--blue-dim); background:var(--blue-wash);
+    max-width:var(--sheet-w);
+  }
+  .award-card img{ width:92px; height:auto; display:block; }
+  .award-name{ font-family:var(--font-display); font-size:23px; font-weight:700; color:var(--ink); margin-bottom:4px; }
+  .award-meta{ font-family:var(--font-mono); font-size:12px; color:var(--copper); letter-spacing:0.03em; margin-bottom:10px; }
+  .award-card p{ margin:0; max-width:560px; color:var(--ink-mute); }
+  @media (max-width:600px){ .award-card{ grid-template-columns:1fr; text-align:left; } .award-card img{ width:72px; } }
+
+  /* CAPABILITIES (SKILLS) */
+  .skill-block{ padding:18px 0; border-top:1px solid var(--line); }
+  .skill-block:first-child{ border-top:none; }
+  .skill-block h3{ font-family:var(--font-mono); font-size:12px; color:var(--blue); letter-spacing:0.03em; margin-bottom:10px; font-weight:500; text-transform:uppercase; }
+  .skill-tags{ display:flex; flex-wrap:wrap; gap:8px; }
+  .skill-tag{
+    font-size:13px; padding:6px 12px; border:1px solid var(--line); color:var(--ink);
+    background:var(--paper); border-radius:2px;
+  }
+
+  /* OPEN TOOLS */
+  .tool-list{ border-top:1px solid var(--line); margin:28px 0 8px; }
+  .tool-row{ display:grid; grid-template-columns:1fr auto; gap:20px; padding:18px 0; border-bottom:1px solid var(--line); align-items:start; }
+  .tool-pillar{ font-family:var(--font-mono); font-size:11.5px; color:var(--copper); letter-spacing:0.03em; text-transform:uppercase; margin-bottom:4px; }
+  .tool-name{ font-family:var(--font-display); font-weight:700; font-size:19px; color:var(--ink); }
+  .tool-desc{ margin:4px 0 0; color:var(--ink-mute); font-size:14.5px; max-width:560px; }
+  .tool-link{ font-family:var(--font-mono); font-size:12px; white-space:nowrap; padding-top:4px; }
+  .tool-note{ color:var(--ink-mute); font-size:13.5px; max-width:var(--content-w); margin-top:18px; }
+  @media (max-width:600px){ .tool-row{ grid-template-columns:1fr; gap:8px; } }
+
+  /* PHILOSOPHY */
+  .philosophy-grid{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; margin:30px 0 32px; }
+  .philosophy-item{ padding:22px 20px; border:1px solid var(--line); background:var(--paper); }
+  .philosophy-item .p-title{ font-family:var(--font-display); font-weight:700; font-size:19px; color:var(--blue); margin-bottom:8px; }
+  .philosophy-item p{ margin:0; color:var(--ink-mute); font-size:14.5px; }
+  @media (max-width:820px){ .philosophy-grid{ grid-template-columns:1fr; } }
+
+  /* CONTACT */
+  #contact.sheet{ text-align:center; padding:68px 40px; }
+  #contact .eyebrow{ justify-content:center; }
+  #contact .eyebrow::before{ display:none; }
+  #contact .subhead{ margin:0 auto 22px; }
+  #contact .journey-tags{ justify-content:center; margin:0 auto 30px; max-width:560px; }
+  #contact .contact-links{ display:flex; align-items:center; justify-content:center; gap:22px; flex-wrap:wrap; }
+  #contact .email, #contact .linkedin{
+    font-family:var(--font-mono); font-size:21px; color:var(--blue);
+    text-decoration:none; border-bottom:1px solid var(--blue-dim); padding-bottom:4px;
+  }
+  #contact .linkedin{ font-size:16px; display:inline-flex; align-items:center; gap:6px; }
+  #contact .closing-line{ text-align:center; margin:32px auto 0; border-top:none; padding-top:0; }
+
+  footer.sitefoot{ text-align:center; padding:34px 20px; color:var(--ink-mute); font-family:var(--font-mono); font-size:11px; }
+  footer.sitefoot .foot-name{ font-family:var(--font-display); font-weight:700; font-size:16px; color:var(--ink); margin-bottom:4px; }
+  footer.sitefoot .foot-role{ color:var(--blue); margin-bottom:10px; }
+  footer.sitefoot .foot-tag{ max-width:420px; margin:0 auto 14px; font-family:var(--font-body); font-size:13px; }
+
+  /* ONE ORCHESTRATED ENTRANCE */
+  .hero-eyebrow, .hero h1, .hero .role-tag, .hero .position-line, .hero .support-line, .hero .ctas, .hero-photo-frame{
+    opacity:0; transform:translateY(14px); animation:rise 0.7s ease forwards;
+  }
+  .hero-photo-frame{ animation-delay:0.05s; }
+  .hero-eyebrow{ animation-delay:0.12s; }
+  .hero h1{ animation-delay:0.2s; }
+  .hero .role-tag{ animation-delay:0.28s; }
+  .hero .position-line{ animation-delay:0.36s; }
+  .hero .support-line{ animation-delay:0.44s; }
+  .hero .ctas{ animation-delay:0.52s; }
+  @keyframes rise{ to{ opacity:1; transform:translateY(0); } }
+  @media (prefers-reduced-motion: reduce){
+    .hero-eyebrow, .hero h1, .hero .role-tag, .hero .position-line, .hero .support-line, .hero .ctas, .hero-photo-frame{
+      opacity:1; transform:none; animation:none;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-nav">
+  <span class="mark"><strong>Pratap Nayak</strong><span class="mark-role"> · Manufacturing Engineering &amp; Technology Leader</span></span>
+  <nav id="primary-nav">
+    <a href="#story" data-nav>Story</a>
+    <a href="#team" data-nav>Team</a>
+    <a href="#experience" data-nav>Experience</a>
+    <a href="#transformation" data-nav>Transformation</a>
+    <a href="#education" data-nav>Education</a>
+    <a href="#awards" data-nav>Award</a>
+    <a href="#tools" data-nav>Tools</a>
+    <a href="#contact" data-nav>Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-photo-frame">
+    <img src="site-assets/profile-photo.jpg" alt="Pratap Nayak">
+  </div>
+  <div>
+    <div class="hero-eyebrow"><strong>Manager, Engineering Technology</strong> · Kennametal</div>
+    <h1>Pratap Nayak</h1>
+    <div class="role-tag">Manufacturing Engineering &amp; Technology Leader</div>
+    <p class="position-line">I lead the engineering that solves machining problems for global manufacturers, and turn each solution into a system the whole team can reuse.</p>
+    <p class="support-line">22 years across CNC operations, tool design, machining solutions and engineering management. Built a solutions engineering team from the ground up, then extended it with a Microsoft 365 knowledge platform and a Copilot agent that put proven solutions within reach of every engineer.</p>
+    <div class="ctas">
+      <a class="btn primary" href="#story">Read the Story</a>
+      <a class="btn secondary" href="#contact">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- FACT ROW -->
+<div class="impact-snapshot">
+  <div class="stat-row">
+    <div class="stat"><div class="num">22</div><div class="lbl">YEARS IN INDUSTRY</div></div>
+    <div class="stat"><div class="num">7</div><div class="lbl">END-MARKET INDUSTRIES</div></div>
+    <div class="stat"><div class="num">2026</div><div class="lbl">SPECIAL RECOGNITION AWARD</div></div>
+    <div class="stat"><div class="num">5</div><div class="lbl">FREE LIVE TOOLS</div></div>
+  </div>
+</div>
+
+<!-- INDUSTRIES STRIP -->
+<div class="capability-strip">
+  <p class="cap-head">Cutting tool and machining solutions for the industries that can't afford to get it wrong.</p>
+  <p class="cap-body">The Component Machining Solutions Engineering team, which I built from the ground up, provides cutting tool solutions for industrial component machining, solving the efficiency, productivity and cost problems that come from global OEMs.</p>
+  <div class="cap-tags">
+    <span class="cap-tag">Aerospace</span>
+    <span class="cap-tag">Automotive</span>
+    <span class="cap-tag">General Engineering</span>
+    <span class="cap-tag">Medical</span>
+    <span class="cap-tag">Energy</span>
+    <span class="cap-tag">Power Generation</span>
+    <span class="cap-tag">EV</span>
+  </div>
+</div>
+
+<!-- SECTION 1: THROUGHLINE -->
+<section class="sheet" id="story">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">The Throughline</div>
+  <h2>From the Machine to the System</h2>
+  <p class="subhead">For more than two decades, one pattern has held.</p>
+
+  <div class="body-copy">
+    <p>A machining problem is only solved once. A system solves it every time after.</p>
+    <p>My career follows that pattern: start at the machine, understand the problem at the cut, then build the process, the team and the tools that let others reach the same answer without asking me.</p>
+    <p>That path ran from CNC operations through tool design and machining solutions to engineering management, knowledge management and AI-enabled engineering.</p>
+  </div>
+
+  <div class="pivot">The result is a career built not around individual projects, but around capability that outlasts them.</div>
+
+  <p class="pullquote">Every problem my team solves ends up as a documented solution the next engineer can find.</p>
+
+  <div class="title-block"><span>SHEET 01 / 12</span><span>THROUGHLINE</span><span>REV 2026</span></div>
+</section>
+
+<!-- SECTION 2: TEAM AND DELIVERY -->
+<section class="sheet" id="team">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">Team &amp; Delivery</div>
+  <h2>Built the Team. Built the Practice.</h2>
+  <p class="subhead">A capability only counts if the team can sustain it.</p>
+
+  <div class="body-copy">
+    <ul>
+      <li>Built the Component Machining Solutions Engineering team from the ground up</li>
+      <li>Developed engineers into future leaders</li>
+      <li>Established repeatable engineering processes and shared knowledge practices</li>
+      <li>Improved delivery predictability across diverse end-market projects</li>
+      <li>Created digital systems that keep what the team learns</li>
+    </ul>
+  </div>
+
+  <div class="pivot">The focus has never been individual heroics. It has been building a team and a practice that keep performing.</div>
+
+  <div class="title-block"><span>SHEET 02 / 12</span><span>TEAM &amp; DELIVERY</span><span>REV 2026</span></div>
+</section>
+
+<!-- SECTION 3: EXPERIENCE -->
+<section class="sheet" id="experience">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">Career Journey</div>
+  <h2>22 Years, Machine to Management</h2>
+  <p class="subhead">Manufacturing, machining, tooling and engineering solutions, with a consistent move from technical execution toward leadership and transformation.</p>
+
+  <div class="journey-tags">
+    <span class="journey-tag">CNC Manufacturing Operations</span>
+    <span class="journey-tag">Tool Design &amp; Development</span>
+    <span class="journey-tag">Machining Solution Engineering</span>
+    <span class="journey-tag">Process Optimization</span>
+    <span class="journey-tag">Engineering Management</span>
+    <span class="journey-tag">Knowledge Management</span>
+    <span class="journey-tag">Engineering Digitalization</span>
+    <span class="journey-tag">AI-Enabled Engineering</span>
+    <span class="journey-tag">Team Development</span>
+  </div>
+
+  <div class="role">
+    <div class="role-head">
+      <span class="role-title">Manager, Engineering Technology</span>
+      <span class="role-time mono">Kennametal Shared Services · Dec 2019–Present</span>
+    </div>
+    <div class="role-sub">Bengaluru — Kennametal, Inc., a global industrial technology leader in cutting tools, engineered components and wear-resistant solutions</div>
+    <ul>
+      <li>Built the Component Machining Solutions Engineering team from the ground up.</li>
+      <li>Designed the Knowledge Management system and the Solutions Intelligence Copilot Agent, so proven solutions are captured once and found by every engineer.</li>
+      <li>Led process optimization and automation initiatives that reduced engineering revision effort and cost.</li>
+      <li>Designed interactive Power BI dashboards integrating MS Access project databases for data-driven decisions.</li>
+      <li>Shortened project delivery lead time while sustaining high on-time delivery across diverse end-market projects.</li>
+      <li>Developed operational excellence initiatives that were adopted by Kennametal globally.</li>
+    </ul>
+  </div>
+
+  <div class="role-toggle-wrap">
+    <button class="role-toggle" id="history-toggle" aria-expanded="false" aria-controls="role-history">Show the full role history (5 more roles) ↓</button>
+  </div>
+
+  <div class="role-history" id="role-history">
+    <div class="role compact">
+      <div class="role-head">
+        <span class="role-title">Technical Manager, Engineering Technology</span>
+        <span class="role-time mono">Kennametal · Jan 2017–Nov 2019</span>
+      </div>
+      <ul>
+        <li>Designed and deployed a skill matrix that exposed skill gaps across the team, then led upskilling to close them.</li>
+        <li>Built a standardized database and process for retrieving proven engineering methods, shortening lead time.</li>
+        <li>Delivered global-standard techno-commercial tooling proposals across Kennametal regions.</li>
+      </ul>
+    </div>
+    <div class="role compact">
+      <div class="role-head">
+        <span class="role-title">Assistant Manager, Engineering Technology</span>
+        <span class="role-time mono">Kennametal · Oct 2010–Dec 2016</span>
+      </div>
+      <ul>
+        <li>Integrated engineering resource planning with scheduling systems to match workload with expertise.</li>
+        <li>Led standardization initiatives that raised productivity and aligned timelines with business objectives.</li>
+        <li>Set a new on-time delivery high for the team.</li>
+      </ul>
+    </div>
+    <div class="role compact">
+      <div class="role-head">
+        <span class="role-title">Executive Design</span>
+        <span class="role-time mono">Kennametal · Oct 2008–Sep 2010</span>
+      </div>
+      <ul>
+        <li>Developed CAD tool designs to industry standards, improving operational efficiency.</li>
+        <li>Simplified and automated documentation for tier-1 auto OEM customers.</li>
+        <li>Built QC checklists into the design process, cutting errors.</li>
+      </ul>
+    </div>
+    <div class="role compact">
+      <div class="role-head">
+        <span class="role-title">Associate Design</span>
+        <span class="role-time mono">Kennametal · Dec 2006–Sep 2008</span>
+      </div>
+      <ul>
+        <li>Designed and drafted cutting tools in NX CAD, applying GD&amp;T to manufacturing standards.</li>
+        <li>Delivered designs on time across NX CAD and ACAD platforms.</li>
+        <li>Wrote LISP programs for ACAD that cut drafting time.</li>
+      </ul>
+    </div>
+    <div class="role compact">
+      <div class="role-head">
+        <span class="role-title">CNC Engineer</span>
+        <span class="role-time mono">Toyama Electric Ltd. · Oct 2002–Oct 2005</span>
+      </div>
+      <div class="role-sub" style="margin-bottom:8px;">Hoskote, Karnataka</div>
+      <ul>
+        <li>Implemented process plans and schedules that cut CNC lead times.</li>
+        <li>Standardized tool-change and setup procedures for consistent productivity gains.</li>
+        <li>Directed weekly root-cause workshops that resolved recurring issues and reduced defects across four CNC lines.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="closing-line">Two companies, one continuous thread: start with the machine, understand the problem at the metal, then build the system that solves it for everyone else.</div>
+  <div class="title-block"><span>SHEET 03 / 12</span><span>EXPERIENCE</span><span>REV 2026</span></div>
+</section>
+
+<!-- SECTION 4: FEATURED TRANSFORMATION -->
+<section class="sheet" id="transformation">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">Featured Transformation</div>
+  <h2>How Proven Methods Became a Searchable System</h2>
+  <p class="subhead">A multi-year effort that moved engineering knowledge from individual experience into something the whole team can use.</p>
+
+  <div class="body-copy">
+    <p><strong>Challenge.</strong> Engineering knowledge lived in documents, spreadsheets, emails and individual experience. Finding a proven solution often depended on knowing who to ask rather than where to look. As project volume grew, retrieval and reuse became a constraint.</p>
+  </div>
+
+  <div class="stage-flow">
+    <div class="stage">
+      <span class="stage-num mono">01</span>
+      <div>
+        <span class="stage-title">Workflow Digitization</span>
+        <span class="stage-time">2020–2023</span>
+        <p>Led the move from paperwork-based engineering workflows to a digitally managed environment.</p>
+        <div class="result-tags">
+          <span class="result-tag">Faster access to engineering information</span>
+          <span class="result-tag">Greater visibility</span>
+          <span class="result-tag">Less administrative overhead</span>
+        </div>
+      </div>
+    </div>
+    <div class="stage">
+      <span class="stage-num mono">02</span>
+      <div>
+        <span class="stage-title">Standardized Knowledge Reuse</span>
+        <span class="stage-time">2023–2024</span>
+        <p>Designed a standard process for capturing, organizing and reusing proven engineering methods across projects.</p>
+        <div class="result-tags">
+          <span class="result-tag">Improved consistency</span>
+          <span class="result-tag">Less duplicated effort</span>
+          <span class="result-tag">Shorter lead times</span>
+        </div>
+      </div>
+    </div>
+    <div class="stage current">
+      <span class="stage-num mono">03</span>
+      <div>
+        <span class="stage-title">Knowledge Management Platform &amp; Copilot Agent</span>
+        <span class="stage-time">2025–2026</span>
+        <p>Designed and implemented a Microsoft 365 Knowledge Management platform with Copilot capabilities, so engineers can find, reuse and apply the organization's knowledge quickly.</p>
+        <div class="result-tags">
+          <span class="result-tag">Knowledge assets captured and shared</span>
+          <span class="result-tag">Faster solution turnaround</span>
+          <span class="result-tag">Faster knowledge discovery</span>
+          <span class="result-tag">Dependable on-time delivery</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="callout"><strong>Outcome.</strong> Engineering knowledge became a team capability rather than an individual dependency, improving speed, consistency and knowledge retention.</div>
+
+  <div class="title-block"><span>SHEET 04 / 12</span><span>TRANSFORMATION</span><span>REV 2026</span></div>
+</section>
+
+<!-- SECTION 5: PHILOSOPHY -->
+<section class="sheet" id="philosophy">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">Leadership Philosophy</div>
+  <h2>People. Process. Technology.</h2>
+  <p class="subhead">Sustainable engineering performance comes from the alignment of all three.</p>
+
+  <div class="philosophy-grid">
+    <div class="philosophy-item">
+      <div class="p-title">Technology</div>
+      <p>Technology alone does not solve organizational challenges.</p>
+    </div>
+    <div class="philosophy-item">
+      <div class="p-title">Process</div>
+      <p>Processes without adoption do not scale.</p>
+    </div>
+    <div class="philosophy-item">
+      <div class="p-title">People</div>
+      <p>People without systems become bottlenecks.</p>
+    </div>
+  </div>
+
+  <div class="body-copy">
+    <p>My approach is to give engineering teams a way of working that is consistent, shared and always improving.</p>
+  </div>
+
+  <p class="pullquote">The goal is always the same: make good engineering repeatable.</p>
+
+  <div class="title-block"><span>SHEET 05 / 12</span><span>PHILOSOPHY</span><span>REV 2026</span></div>
+</section>
+
+<!-- SECTION 6: EDUCATION -->
+<section class="sheet" id="education">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">Education &amp; Continuous Learning</div>
+  <h2>Experience First. Learning Always.</h2>
+  <p class="subhead">Formal education has consistently followed practical challenges and organizational needs.</p>
+
+  <div class="edu-grid">
+    <div class="body-copy">
+      <p>I completed my Diploma in Tool &amp; Die Making at the Central Tool Room &amp; Training Center, Bhubaneswar, in 2002. From there, I went straight into CNC engineering at Toyama Electric, and then into Kennametal, building two decades of hands-on machining and cutting-tool solutioning before I went back for a formal engineering degree.</p>
+      <p>In 2025, I completed my B.Tech in Engineering Technology through BITS Pilani's Work Integrated Learning Programme, earning an 8.15 CGPA while running my team full-time. In 2026, I joined IIM Sirmaur's Executive MBA, focused on leadership, business strategy and the application of AI within modern organizations.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-row"><span class="yr mono">1998</span><span class="ms">HSCE — K &amp; B High School, Khukundia, Odisha (80.5%)</span></div>
+      <div class="timeline-row"><span class="yr mono">2002</span><span class="ms">Diploma in Tool &amp; Die Making — Central Tool Room &amp; Training Center, Bhubaneswar (75%)</span></div>
+      <div class="timeline-row"><span class="yr mono">2025</span><span class="ms">B.Tech, Engineering Technology — BITS Pilani (WILP), CGPA 8.15, while employed full-time</span></div>
+      <div class="timeline-row"><span class="yr mono">2026–28</span><span class="ms">Executive MBA "with AI" — IIM Sirmaur</span></div>
+    </div>
+  </div>
+
+  <div class="closing-line">Two decades of practice came before the degrees. Now the theory sharpens the practice.</div>
+  <div class="title-block"><span>SHEET 06 / 12</span><span>EDUCATION</span><span>REV 2026</span></div>
+</section>
+
+<!-- SECTION 7: CREDENTIALS -->
+<section class="sheet" id="credentials">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">Still Adding to the Toolkit</div>
+  <h2>Never Finished Learning</h2>
+  <p class="subhead">Formal credentials picked up alongside, not instead of, the day job.</p>
+
+  <div class="cred-grid">
+    <div class="cred-col">
+      <h3>AI &amp; Data</h3>
+      <div class="cred-item">
+        <div class="cred-name">Advanced Digital Transformation</div>
+        <div class="cred-meta">Coursera &amp; IIM Ahmedabad · 2025</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-name">Prompt Engineering</div>
+        <div class="cred-meta">Coursera &amp; Vanderbilt University · 2025</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-name">Python for Data Science, AI &amp; Development</div>
+        <div class="cred-meta">IBM / Coursera · 2025</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-name">Microsoft SQL Server 2022 Essential Training</div>
+        <div class="cred-meta">LinkedIn Learning · 2025</div>
+      </div>
+    </div>
+    <div class="cred-col">
+      <h3>Engineering &amp; Tools</h3>
+      <div class="cred-item">
+        <div class="cred-name">Power BI — Business Intelligence, Beginner to Advanced</div>
+        <div class="cred-meta">Udemy · 2023</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-name">The Ultimate Excel VBA Userform with Access Database</div>
+        <div class="cred-meta">Udemy · 2022</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-name">Certified Metal Cutting Professional</div>
+        <div class="cred-meta">Widia &amp; ToolingU · 2019</div>
+      </div>
+    </div>
+    <div class="cred-col">
+      <h3>Leadership Development</h3>
+      <div class="cred-item">
+        <div class="cred-name">Leadership Agility</div>
+        <div class="cred-meta">Oscar Murphy Life Strategists, Kennametal · 2019</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-name">The 7 Habits of Highly Effective People</div>
+        <div class="cred-meta">FranklinCovey · 2018</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-name">Transforming Leaders Workshop</div>
+        <div class="cred-meta">The Ken Blanchard Companies · 2016</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-name">Supervisor Training Program</div>
+        <div class="cred-meta">Kennametal Knowledge Center · 2011</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="closing-line">A diploma, a B.Tech and now an Executive MBA, plus eleven certifications spanning technical AI skills and leadership development, all pointed the same way: leading manufacturing technology.</div>
+  <div class="title-block"><span>SHEET 07 / 12</span><span>CREDENTIALS</span><span>REV 2026</span></div>
+</section>
+
+<!-- SECTION 8: AWARD -->
+<section class="sheet" id="awards">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">Recognized for It</div>
+  <h2>Special Recognition Award</h2>
+  <p class="subhead">For pioneering AI-driven knowledge engineering inside Kennametal.</p>
+
+  <div class="award-card">
+    <img src="site-assets/special-recognition-award-2026.jpg" alt="Kennametal Special Recognition Award 2026, presented to Pratap Nayak">
+    <div>
+      <div class="award-name">Special Recognition Award — 2026</div>
+      <div class="award-meta">KENNAMETAL, INC.</div>
+      <p>Recognized for conceptualizing and developing the Solutions Intelligence Copilot Agent, the first Copilot agent built within Kennametal's Technology function, and for leading the broader digital transformation of the Component Machining Solutions Engineering team.</p>
+    </div>
+  </div>
+
+  <div class="title-block"><span>SHEET 08 / 12</span><span>AWARD</span><span>REV 2026</span></div>
+</section>
+
+<!-- SECTION 9: CORE CAPABILITIES -->
+<section class="sheet" id="capabilities">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">What I Bring</div>
+  <h2>Core Capabilities</h2>
+  <p class="subhead">Manufacturing depth, technology that makes it reusable, and the leadership to sustain it.</p>
+
+  <div class="skill-block">
+    <h3>MANUFACTURING</h3>
+    <div class="skill-tags">
+      <span class="skill-tag">Machining Solutions</span>
+      <span class="skill-tag">Cutting Tool Applications</span>
+      <span class="skill-tag">Tool Design</span>
+      <span class="skill-tag">Productivity Improvement</span>
+      <span class="skill-tag">Cycle Time Reduction</span>
+      <span class="skill-tag">Cost Per Part Optimization</span>
+      <span class="skill-tag">Process Engineering</span>
+    </div>
+  </div>
+  <div class="skill-block">
+    <h3>TECHNOLOGY</h3>
+    <div class="skill-tags">
+      <span class="skill-tag">Knowledge Management</span>
+      <span class="skill-tag">Microsoft 365 Solutions</span>
+      <span class="skill-tag">Copilot &amp; AI Adoption</span>
+      <span class="skill-tag">Workflow Digitization</span>
+      <span class="skill-tag">Power BI &amp; Data</span>
+      <span class="skill-tag">Information Architecture</span>
+    </div>
+  </div>
+  <div class="skill-block">
+    <h3>LEADERSHIP</h3>
+    <div class="skill-tags">
+      <span class="skill-tag">Team Building</span>
+      <span class="skill-tag">Talent Development</span>
+      <span class="skill-tag">Cross-Functional Leadership</span>
+      <span class="skill-tag">Process Standardization</span>
+      <span class="skill-tag">Change Leadership</span>
+      <span class="skill-tag">Continuous Improvement</span>
+      <span class="skill-tag">Performance Management</span>
+    </div>
+  </div>
+
+  <div class="title-block"><span>SHEET 09 / 12</span><span>CAPABILITIES</span><span>REV 2026</span></div>
+</section>
+
+<!-- SECTION 10: OPEN TOOLS -->
+<section class="sheet" id="tools">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">Open Tools</div>
+  <h2>Free Tools, Built to Be Checked</h2>
+  <p class="subhead">Calculators and decision aids I build in the open, from machining economics to AI business cases and hiring decisions.</p>
+
+  <div class="tool-list">
+    <div class="tool-row">
+      <div>
+        <div class="tool-pillar">Manufacturing</div>
+        <div class="tool-name">Cost per Part</div>
+        <p class="tool-desc">A business-case calculator for machining cost per part, with NPV and break-even.</p>
+      </div>
+      <a class="tool-link" href="https://nayak-pratap.github.io/MBA-Business-Case-Cost-per-Part/" target="_blank" rel="noopener">Open the tool ↗</a>
+    </div>
+    <div class="tool-row">
+      <div>
+        <div class="tool-pillar">Technology</div>
+        <div class="tool-name">Engineering AI Value Case</div>
+        <p class="tool-desc">An evidence-tagged value case for engineering AI use cases. It separates measured inputs from assumptions and shows which assumption could break the case.</p>
+      </div>
+      <a class="tool-link" href="https://nayak-pratap.github.io/MBA-Engineering-AI-Value-Case/" target="_blank" rel="noopener">Open the tool ↗</a>
+    </div>
+    <div class="tool-row">
+      <div>
+        <div class="tool-pillar">Operations &amp; Supply Chain</div>
+        <div class="tool-name">Facility Location (MILP)</div>
+        <p class="tool-desc">Facility location decisions modelled as a mixed-integer linear program.</p>
+      </div>
+      <a class="tool-link" href="https://nayak-pratap.github.io/MBA-SCM-Facility-Location-MILP/" target="_blank" rel="noopener">Open the tool ↗</a>
+    </div>
+    <div class="tool-row">
+      <div>
+        <div class="tool-pillar">Leadership</div>
+        <div class="tool-name">Manager's Field Guide</div>
+        <p class="tool-desc">Say what you are trying to do and get the management frameworks that fit, with templates and small working tools.</p>
+      </div>
+      <a class="tool-link" href="https://nayak-pratap.github.io/MBA-Managers-Field-Guide/" target="_blank" rel="noopener">Open the tool ↗</a>
+    </div>
+    <div class="tool-row">
+      <div>
+        <div class="tool-pillar">Leadership</div>
+        <div class="tool-name">Interview Panel Score Audit</div>
+        <p class="tool-desc">Shows how much interviewer leniency changes a hiring shortlist, and where the data cannot separate candidates.</p>
+      </div>
+      <a class="tool-link" href="https://nayak-pratap.github.io/MBA-Interview-Panel-Score-Audit/" target="_blank" rel="noopener">Open the tool ↗</a>
+    </div>
+  </div>
+
+  <p class="tool-note">Educational and reference use. Verify against manufacturer recommendations and your own policies before applying on the shop floor. All examples are synthetic. Views are my own.</p>
+
+  <div class="title-block"><span>SHEET 10 / 12</span><span>OPEN TOOLS</span><span>REV 2026</span></div>
+</section>
+
+<!-- SECTION 11: NEXT -->
+<section class="sheet" id="next">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">Looking Ahead</div>
+  <h2>Where I'd Like to Lead Next</h2>
+
+  <div class="body-copy">
+    <p>I want to lead manufacturing or engineering technology for an organization that makes, or helps others make, precision components.</p>
+    <p>That means owning how expertise is captured, how solutions are delivered, and how technology, including AI, makes both faster and more reliable.</p>
+  </div>
+
+  <p class="pullquote">Machining expertise, engineered to scale.</p>
+
+  <div class="title-block"><span>SHEET 11 / 12</span><span>LOOKING AHEAD</span><span>REV 2026</span></div>
+</section>
+
+<!-- CONTACT -->
+<section class="sheet" id="contact">
+  <span class="tick-bl"></span><span class="tick-br"></span>
+  <div class="eyebrow">Let's Connect</div>
+  <h2>Let's Connect</h2>
+  <p class="subhead">Interested in discussing:</p>
+  <div class="journey-tags">
+    <span class="journey-tag">Manufacturing Technology Leadership</span>
+    <span class="journey-tag">Machining &amp; Cutting Tool Solutions</span>
+    <span class="journey-tag">Manufacturing Transformation</span>
+    <span class="journey-tag">Knowledge Management</span>
+    <span class="journey-tag">AI-Enabled Engineering</span>
+    <span class="journey-tag">Engineering Team Building</span>
+  </div>
+  <div class="contact-links">
+    <a class="email" href="mailto:pratapnayak.work@gmail.com">pratapnayak.work@gmail.com</a>
+    <a class="linkedin" href="https://www.linkedin.com/in/pratap-nayak" target="_blank" rel="noopener">linkedin.com/in/pratap-nayak ↗</a>
+  </div>
+  <div class="closing-line">Open to conversations with engineering and manufacturing leaders.</div>
+  <div class="title-block"><span>SHEET 12 / 12</span><span>CONTACT</span><span>REV 2026</span></div>
+</section>
+
+<footer class="sitefoot">
+  <div class="foot-name">PRATAP NAYAK</div>
+  <div class="foot-role">Manufacturing Engineering &amp; Technology Leader</div>
+  <div class="foot-tag">Machining expertise, engineered to scale.</div>
+  <div>© Pratap Nayak</div>
+</footer>
+
+<script>
+  const links = document.querySelectorAll('#primary-nav a');
+  const sections = Array.from(links).map(l => document.querySelector(l.getAttribute('href')));
+  const setActive = () => {
+    let idx = 0;
+    const y = window.scrollY + 120;
+    sections.forEach((s, i) => { if (s && s.offsetTop <= y) idx = i; });
+    links.forEach((l, i) => l.classList.toggle('active', i === idx));
+  };
+  window.addEventListener('scroll', setActive, { passive: true });
+  setActive();
+
+  const toggleBtn = document.getElementById('history-toggle');
+  const historyPanel = document.getElementById('role-history');
+  toggleBtn.addEventListener('click', () => {
+    const open = historyPanel.classList.toggle('open');
+    toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggleBtn.textContent = open
+      ? 'Hide the full role history ↑'
+      : 'Show the full role history (5 more roles) ↓';
+  });
+</script>
+
+</body>
+</html>
