@@ -31,7 +31,7 @@ I lead the engineering that solves machining problems for global manufacturers, 
 
 ## Background
 
-- Leads a team of cutting tool and machining solutions engineers
+- Lead a team of cutting tool and machining solutions engineers
 - Built an AI-enabled engineering knowledge system on Microsoft 365 and Copilot
 - Executive MBA (with AI), IIM Sirmaur
 - B.Tech, Engineering Technology, BITS Pilani (WILP)
