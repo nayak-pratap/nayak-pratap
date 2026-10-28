@@ -33,9 +33,9 @@ I lead the engineering that solves machining problems for global manufacturers, 
 
 - Lead a team of cutting tool and machining solutions engineers
 - Built an AI-enabled engineering knowledge system on Microsoft 365 and Copilot
-- Executive MBA (with AI), IIM Sirmaur
+- Executive MBA (with AI), IIM Sirmaur [AY2026-28]
 - B.Tech, Engineering Technology, BITS Pilani (WILP)
-- Preparing for Lean Six Sigma Black Belt
+- Diploma in Tool & Die Making, CTTC Bhubaneswar
 
 ## Connect
 
