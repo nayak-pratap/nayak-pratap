@@ -26,7 +26,6 @@ I lead the engineering that solves machining problems for global manufacturers, 
 
 | Tool | What it does |
 |---|---|
-| [Manager's Field Guide](https://nayak-pratap.github.io/MBA-Managers-Field-Guide/) | Say what you are trying to do and get the management frameworks that fit, with templates and small working tools |
 | [Interview Panel Score Audit](https://nayak-pratap.github.io/MBA-Interview-Panel-Score-Audit/) | Shows how much interviewer leniency changes a hiring shortlist, and where the data cannot separate candidates |
 
 ## Background
