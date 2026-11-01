@@ -5,7 +5,7 @@ Manager, Engineering Technology, Kennametal · Executive MBA (with AI), IIM Sirm
 
 > Machining expertise, engineered to scale.
 
-I build engineering teams from zero, keep them together, and turn machining expertise into systems that scale. This profile is where I build in the open: free tools for manufacturing, technology and leadership decisions, each one checkable.
+I build engineering teams from zero and turn machining expertise into systems that scale. This profile is where I build in the open: free tools for manufacturing, technology and leadership decisions, each one checkable.
 
 ---
 
