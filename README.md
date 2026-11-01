@@ -15,7 +15,7 @@ I build engineering teams from zero, keep them together, and turn machining expe
 |---|---|
 | **Builds capability from zero** | Created a machining solutions engineering team from the ground up. A large project portfolio across multiple end-market industries. |
 | **Acts beyond the brief** | Conceived and delivered digital transformation, a Microsoft 365 knowledge platform and one of the first Copilot-based agents at Kennametal, none of it in my job description. Recognized internally for it. |
-| **Keeps teams together** | Core team has stayed intact. Meaningful skill gaps found and closed across the workforce. Associate engineers grown into assistant managers. |
+| **Keeps teams together** | I keep my core team together and help people grow into bigger roles. |
 | **Speaks machining and business** | Over two decades from CNC floor to engineering management, now paired with an MBA with AI. I state engineering changes as business cases. |
 
 ## Results
