@@ -7,8 +7,6 @@ Manager, Engineering Technology, Kennametal · Executive MBA (with AI), IIM Sirm
 
 I build engineering teams from zero, keep them together, and turn machining expertise into systems that scale. This profile is where I build in the open: free tools for manufacturing, technology and leadership decisions, each one checkable.
 
-**Executive profile and full story:** [pratapnayak.netlify.app](https://pratapnayak.netlify.app) · **LinkedIn:** [pratap-nayak](https://www.linkedin.com/in/pratap-nayak)
-
 ---
 
 ## What I bring
@@ -31,7 +29,7 @@ I build engineering teams from zero, keep them together, and turn machining expe
 
 ## Free tools
 
-Each tool applies one idea from my work. The assumptions are visible, so you can challenge them.
+Each tool is a working example of one idea in manufacturing, technology or leadership decisions, built independently with synthetic data. The assumptions are visible, so you can challenge them.
 
 ### Manufacturing and operations
 
@@ -50,13 +48,11 @@ Each tool applies one idea from my work. The assumptions are visible, so you can
 
 | Tool | What it does |
 |---|---|
-| [The Manager's Toolkit](https://pratapnayak.netlify.app/tools/managers-toolkit.html) | Four core frameworks for leading technical teams through change, each with a real case from my career, plus fourteen transformation frameworks and templates |
-| [Manager's Field Guide](https://nayak-pratap.github.io/MBA-Managers-Field-Guide/) | Say what you are trying to do and get the management frameworks that fit, with templates and small working tools |
 | [Interview Panel Score Audit](https://nayak-pratap.github.io/MBA-Interview-Panel-Score-Audit/) | Shows how much interviewer leniency changes a hiring shortlist, and where the data cannot separate candidates |
 
 ## Skills I build with
 
-`Microsoft 365` · `Copilot & AI agents` · `Power BI` · `Python` · `SQL` · `Power Apps` · `Excel VBA` · `NX CAD` · `Knowledge management` · `Process automation`
+`Microsoft 365` · `Copilot & AI agents` · `Power BI` · `Power Automate` · `MS Access` · `Python` · `SQL` · `Power Apps` · `Excel VBA` · `NX CAD` · `Knowledge management` · `Process automation`
 
 ## Background
 
@@ -68,7 +64,7 @@ Each tool applies one idea from my work. The assumptions are visible, so you can
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/pratap-nayak) · [Portfolio](https://pratapnayak.netlify.app)
+[LinkedIn](https://www.linkedin.com/in/pratap-nayak)
 
 ---
 
