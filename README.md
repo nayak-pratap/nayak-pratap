@@ -14,6 +14,7 @@ I lead the engineering that solves machining problems for global manufacturers, 
 | Tool | What it does |
 |---|---|
 | [Quality Tools for Manufacturing](https://nayak-pratap.github.io/ENG_MFG_Quality_Tools/) | Browser-based calculators for quality methods used on machining and assembly floors: SPC and capability, FMEA, Gage R&R, 8D, PPAP, OEE, value stream mapping and more. Runs locally, so your data never leaves the page |
+| [Six Sigma Green Belt Toolkit](https://nayak-pratap.github.io/Six_Sigma_Green_Belt_Toolkit/) | Twenty browser tools in DMAIC order, from project charter and SIPOC to Gage R&R, capability, hypothesis tests, FMEA, DOE, control charts and control plan. Each has a worked machining example and a print-ready output |
 | [Cost per Part](https://nayak-pratap.github.io/MBA-Business-Case-Cost-per-Part/) | Business-case calculator for machining cost per part, with NPV and break-even |
 | [Facility Location (MILP)](https://nayak-pratap.github.io/MBA-SCM-Facility-Location-MILP/) | Facility location decisions modelled as a mixed-integer linear program |
 
@@ -41,10 +42,6 @@ I lead the engineering that solves machining problems for global manufacturers, 
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/pratap-nayak)
-
-## Portfolio
-
-[pratapnayak.netlify.app](https://pratapnayak.netlify.app/)
 
 ---
 
