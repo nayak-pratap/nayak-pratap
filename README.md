@@ -1,40 +1,19 @@
 # Pratap Nayak
 
-**Manufacturing Engineering & Technology Leader · Digital & Business Transformation**
-Manager, Engineering Technology, Kennametal · Executive MBA (with AI), IIM Sirmaur
+**Manufacturing Engineering & Technology Leader**
+Cutting tool and machining solutions · Executive MBA (with AI), IIM Sirmaur
 
 > Machining expertise, engineered to scale.
 
-I build engineering teams from zero and turn machining expertise into systems that scale. This profile is where I build in the open: free tools for manufacturing, technology and leadership decisions, each one checkable.
-
----
-
-## What I bring
-
-| | |
-|---|---|
-| **Builds capability from zero** | Created a machining solutions engineering team from the ground up. A large project portfolio across multiple end-market industries. |
-| **Acts beyond the brief** | Conceived and delivered digital transformation, a Microsoft 365 knowledge platform and one of the first Copilot-based agents at Kennametal, none of it in my job description. Recognized internally for it. |
-| **Keeps teams together** | I keep my core team together and help people grow into bigger roles. |
-| **Speaks machining and business** | Over two decades from CNC floor to engineering management, now paired with an MBA with AI. I state engineering changes as business cases. |
-
-## Results
-
-- Meaningfully lower engineering revision effort and annual cost
-- Faster project turnaround and stronger on-time delivery
-- Higher team productivity
-- Much less time to find proven knowledge
-- A growing library of reusable knowledge assets
-- Faster solution turnaround
+I lead the engineering that solves machining problems for global manufacturers, and turn each solution into a system the whole team can reuse. Here I build free tools for manufacturing and management decisions.
 
 ## Free tools
-
-Each tool is a working example of one idea in manufacturing, technology or leadership decisions, built independently with synthetic data. The assumptions are visible, so you can challenge them.
 
 ### Manufacturing and operations
 
 | Tool | What it does |
 |---|---|
+| [Quality Tools for Manufacturing](https://nayak-pratap.github.io/ENG_MFG_Quality_Tools/) | Browser-based calculators for quality methods used on machining and assembly floors: SPC and capability, FMEA, Gage R&R, 8D, PPAP, OEE, value stream mapping and more. Runs locally, so your data never leaves the page |
 | [Cost per Part](https://nayak-pratap.github.io/MBA-Business-Case-Cost-per-Part/) | Business-case calculator for machining cost per part, with NPV and break-even |
 | [Facility Location (MILP)](https://nayak-pratap.github.io/MBA-SCM-Facility-Location-MILP/) | Facility location decisions modelled as a mixed-integer linear program |
 
@@ -48,23 +27,24 @@ Each tool is a working example of one idea in manufacturing, technology or leade
 
 | Tool | What it does |
 |---|---|
+| [Manager's Field Guide](https://nayak-pratap.github.io/MBA-Managers-Field-Guide/) | Say what you are trying to do and get the management frameworks that fit, with templates and small working tools |
 | [Interview Panel Score Audit](https://nayak-pratap.github.io/MBA-Interview-Panel-Score-Audit/) | Shows how much interviewer leniency changes a hiring shortlist, and where the data cannot separate candidates |
-
-## Skills I build with
-
-`Microsoft 365` · `Copilot & AI agents` · `Power BI` · `Power Automate` · `MS Access` · `Python` · `SQL` · `Power Apps` · `Excel VBA` · `NX CAD` · `Knowledge management` · `Process automation`
 
 ## Background
 
-- Manager, Engineering Technology, Kennametal Shared Services, Bengaluru (since 2019). 22+ years in CNC operations, tool design, machining solutions and engineering management
-- Executive MBA (with AI), IIM Sirmaur [2026–28]
-- B.Tech, Engineering Technology, BITS Pilani (WILP), CGPA 8.15
+- Lead a team of cutting tool and machining solutions engineers
+- Built an AI-enabled engineering knowledge system on Microsoft 365 and Copilot
+- Executive MBA (with AI), IIM Sirmaur [AY2026-28]
+- B.Tech, Engineering Technology, BITS Pilani (WILP)
 - Diploma in Tool & Die Making, CTTC Bhubaneswar
-- Certified Metal Cutting Professional (Widia & ToolingU). Enrolled in AI-Enabled Lean Six Sigma Black Belt (Benchmarkx360, Jan 2027)
 
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/pratap-nayak)
+
+## Portfolio
+
+[pratapnayak.netlify.app](https://pratapnayak.netlify.app/)
 
 ---
 
