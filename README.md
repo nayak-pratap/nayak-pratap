@@ -7,7 +7,7 @@ Cutting tool and machining solutions · Executive MBA (with AI), IIM Sirmaur
 
 I lead the engineering that solves machining problems for global manufacturers, and turn each solution into a system the whole team can reuse. Here I build free tools for manufacturing and management decisions.
 
-Everything below runs in the browser, needs no install, and keeps your data on your own machine.
+Every tool below runs in the browser, needs no install, and keeps your data on your own machine.
 
 ## Free tools
 
@@ -35,6 +35,12 @@ Everything below runs in the browser, needs no install, and keeps your data on y
 | Tool | What it does |
 |---|---|
 | [Engineering AI Value Case](https://nayak-pratap.github.io/MBA-Engineering-AI-Value-Case/) | Evidence-tagged value case for engineering AI use cases. Separates measured inputs from assumptions, forces an explicit realization factor, and shows which assumptions actually decide the outcome. |
+
+## Conceptual models
+
+| Model | What it covers |
+|---|---|
+| [The Reuse Compounding Loop](https://pratapnayak.netlify.app/research/#reuse-compounding-loop) | A systems-dynamics model of how completed work becomes reusable solutions and embedded practices, why reuse compounds only when governance protects improvement time, and where AI agents can help and where people must decide. Conceptual and not quantitatively calibrated. |
 
 ## Background
 
